@@ -1,0 +1,102 @@
+Op<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gulnar Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <div class="logo">Gulnar.dev</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-container">
+
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Gulnar</span></h1>
+      <p>Full Stack Developer | Passionate about creating responsive & user-friendly websites.</p>
+      <button onclick="scrollToSection('projects')">View My Work</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="profile.png" alt="My Photo">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate Full Stack Developer focused on building modern,
+    responsive and attractive web applications using Java, HTML, CSS and JavaScript.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">Java</div>
+    <div class="card">React</div>
+    <div class="card">Git & GitHub</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="grid">
+
+    <div class="project-card">
+      <h3>E-Commerce Website</h3>
+      <p>Modern shopping website using HTML, CSS, JavaScript(frontend).</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Library Management</h3>
+      <p>CRUD based system using HTML, CSS, JS</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>Modern animated UI with responsive design</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Gulnar | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
